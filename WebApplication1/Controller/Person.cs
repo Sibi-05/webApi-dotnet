@@ -4,9 +4,9 @@ using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.EntityFrameworkCore;
 using WebApplication1.Models;
 
-namespace WebApplication1.EndPoints;
+namespace WebApplication1.Controller;
 
-public static class PersonEndPoint
+public static class PersonController
 {
     public static void MapPersons(this WebApplication app)
     {

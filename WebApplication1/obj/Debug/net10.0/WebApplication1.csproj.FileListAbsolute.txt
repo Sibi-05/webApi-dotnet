@@ -153,3 +153,4 @@
 /Users/sibip/Desktop/Dotnet/WebApplication1/bin/Debug/net10.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
 /Users/sibip/Desktop/Dotnet/WebApplication1/obj/Debug/net10.0/WebApplication1.csproj.AssemblyReference.cache
 /Users/sibip/Desktop/Dotnet/WebApplication1/obj/Debug/net10.0/WebAppli.7D14BD69.Up2Date
+/Users/sibip/Desktop/Dotnet/WebApplication1/obj/Debug/net10.0/WebApplication1.sourcelink.json

@@ -1,6 +1,6 @@
 using System;
 using Microsoft.EntityFrameworkCore;
-using WebApplication1.EndPoints;
+using WebApplication1.Controller;
 
 namespace WebApplication1.Models;
 

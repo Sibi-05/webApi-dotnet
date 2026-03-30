@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using WebApplication1.EndPoints;
+using WebApplication1.Controller;
 using WebApplication1.Models;
 var builder = WebApplication.CreateBuilder(args);
 
